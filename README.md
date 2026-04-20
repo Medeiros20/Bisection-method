@@ -60,6 +60,12 @@ Saida (aproximada):
 Square root: 0.5671
 ```
 
+## 🚀 Como Executar o Projeto
+### Clone o repositório:
+  ```
+  git clone https://github.com/Dev-Joao-Medeiros/Bisection-method.git
+  ```
+
 ## Observacoes
 
 - O metodo so avanca quando `f(a) * f(b) < 0`.
