@@ -10,7 +10,7 @@ public class Main{
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        // Data Input
+        // Data Input for problem
         System.out.println("Entre com a, b, TOL:");
         double a = scanner.nextDouble();
         double b = scanner.nextDouble();
